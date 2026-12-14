@@ -146,3 +146,56 @@ Bảng LWH tại **F11** bàn giao cho Hương (`3.json` sau sửa):
 - `gid 10` (`Pedestrian`): `0.571 × 0.509 × 1.588 m` *(đã khớp)*
 - `gid 11` (`Pedestrian`): `0.680 × 0.694 × 1.864 m`
 - `gid 16` (`Car`): `3.650 × 1.867 × 1.500 m`
+
+## Tổng kết kiểm chéo và chốt Phase 2
+
+Ngày chốt: 14/12/2026
+Người tổng hợp: Nguyễn Tấn Dũng (Leader).
+
+Nhóm đã hoàn thành annotation, Tracking, cấp Global ID, kiểm chéo và đối chiếu kết quả giữa các khúc.
+
+Kết quả ghép bằng tools/ghep.py --track:
+
+| Tiêu chí | Kết quả |
+|---|---:|
+| Số thành viên | 5/5 |
+| Tổng số frame | 25 |
+| Tổng số Global Track | 17 |
+| Shape rời sau ghép | 0 |
+| Cảnh báo GID tại frame gối | 0 |
+| Cảnh báo class tại frame gối | 0 |
+| Cảnh báo hướng xoay tại frame gối | 0 |
+| Cảnh báo kích thước LWH | 16 |
+| Cảnh báo LWH được chấp nhận theo đồng thuận | 16 |
+
+### Xác nhận kết quả tại các frame gối
+
+| Phase | Thành viên | Frame | GID | Kết quả | Quyết định cuối |
+|---|---|---|---|---|---|
+| P2 | Dũng - Quang | 3 | 1-15 | Không còn cảnh báo tại frame gối | Chốt |
+| P2 | Quang - Trại | 7 | 3, 5, 6, 7, 8, 9, 11, 12, 15 | 9 cảnh báo kích thước vượt 15% | Đồng thuận giữ nguyên theo quyết định #12 |
+| P2 | Trại - Hương | 11 | 2, 3 | 2 cảnh báo kích thước vượt 15% | Đồng thuận giữ nguyên |
+| P2 | Hương - Hùng | 16 | 5, 6, 7, 8, 9 | 5 cảnh báo kích thước vượt 15% | Đồng thuận giữ nguyên |
+
+### Kết luận của nhóm
+
+Cả 5 thành viên thống nhất giữ nguyên kết quả annotation Phase 2 hiện tại và không thực hiện thêm thay đổi kích thước chỉ nhằm loại bỏ cảnh báo tự động.
+
+Nhóm ghi nhận đầy đủ 16 cảnh báo kích thước tại các frame gối. Các cảnh báo này vẫn tồn tại trong kết quả kiểm tra tự động và được chấp nhận theo đồng thuận của nhóm.
+
+Kết quả đồng thuận không đồng nghĩa với việc toàn bộ sai lệch hình học đã được loại bỏ.
+
+Các nhận xét QC trước đó được giữ nguyên để bảo đảm khả năng truy vết. Những vấn đề chưa có bằng chứng sửa hoặc xác minh trực quan riêng biệt không được ghi nhận là đã sửa.
+
+Giữ nguyên Global ID, class, các JSON gốc và toàn bộ dữ liệu Phase 1.
+
+Trạng thái: Nhóm thống nhất chốt Phase 2 và chuyển sang hoàn thiện bài nộp.
+
+Thành viên đồng thuận:
+- Nguyễn Tấn Dũng
+- Ngô Thị Minh Quang
+- Bùi Kim Trại
+- Hoàng Thu Hương
+- Nguyễn Trọng Hùng
+
+Người tổng hợp và chốt bài nộp: Nguyễn Tấn Dũng.
