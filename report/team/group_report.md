@@ -38,3 +38,38 @@ Chi tiết đóng góp của từng thành viên nằm trong [TEAM.md](../../TEA
 1. **Bổ sung bước kiểm tra vùng nhìn camera 2D (FOV) ngay trong buổi hiệu chỉnh F0/F12:** Quy ước rõ không gán bất kỳ vật nào có `x < 0` hoặc đã vượt ra ngoài mép ảnh 2D để tránh lệch số lượng vật ở các frame gối.
 2. **Chốt sớm bảng kích thước chuẩn theo từng vật cố định trước khi tách khúc:** Ví dụ thống nhất kích thước mẫu cho cụm `Pedestrian` (`0,7–0,8 m`), `Car`, `Van` và kiểm tra mặt Side ngay sau khi vẽ xong frame đầu mỗi khúc để giảm mạnh số dòng lệch kích thước > 15% khi ghép.
 3. **Liệt kê rõ danh sách vật ngoài 5 lớp thường gặp (như xe buýt `Bus`, xe đạp dựng không người) và quy trình kiểm `tools/ghep.py --track` sớm tại từng điểm nối** ngay khi hoàn thành xong mỗi khúc để tránh tráo hoặc thiếu `gid`.
+
+## Kết quả chốt Phase 2
+
+Ngày chốt: 14/12/2026.
+
+| Chỉ tiêu | Kết quả |
+|---|---:|
+| Số thành viên hoàn thành | 5/5 |
+| JSON gốc | 5/5 |
+| JSON sau kiểm chéo | 5/5 |
+| Báo cáo cá nhân | 5/5 |
+| Tổng số frame | 25 |
+| Tổng số Global Track | 17 |
+| Shape rời sau ghép | 0 |
+| Cảnh báo GID tại frame gối | 0 |
+| Cảnh báo class tại frame gối | 0 |
+| Cảnh báo hướng xoay tại frame gối | 0 |
+| Cảnh báo kích thước tự động | 16 |
+| Cảnh báo kích thước được chấp nhận theo đồng thuận | 16 |
+
+### Phân bố cảnh báo cuối
+
+| Frame gối | Số cảnh báo | Trạng thái |
+|---|---:|---|
+| F3 | 0 | Không còn cảnh báo |
+| F7 | 9 | Đồng thuận theo quyết định #12 |
+| F11 | 2 | Đồng thuận theo quyết định #13 |
+| F16 | 5 | Đồng thuận theo quyết định #14 |
+| Tổng | 16 | Đã ghi nhận đồng thuận |
+
+Cả 5 thành viên thống nhất giữ nguyên kết quả Phase 2 hiện tại. Nhóm ưu tiên chất lượng annotation và ghi nhận trung thực các sai lệch còn tồn tại thay vì điều chỉnh kích thước chỉ để loại bỏ cảnh báo tự động.
+
+Kết quả và quyết định cuối được lưu trong KIEM_CHEO.md và QUYET_DINH.md.
+
+Người chốt: Nguyễn Tấn Dũng (Leader).

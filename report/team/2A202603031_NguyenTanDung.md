@@ -133,3 +133,26 @@ Tôi đã hoàn thành phần annotation, Tracking và cấp Global ID trong ph�
 Kết quả cá nhân đạt tính nhất quán về Global ID và kích thước Track, không còn cảnh báo tại frame gối F3 trong lần ghép thử gần nhất.
 
 Công việc tiếp theo là tổng hợp kết quả sau khi các thành viên xử lý những cảnh báo còn lại, kiểm tra checkpoint và hoàn thiện bài nộp chính thức của nhóm.
+
+## 9. Kết quả chốt bài nộp
+
+Sau khi các thành viên hoàn thành cập nhật và thống nhất phương án xử lý, tôi thực hiện ghép lại toàn bộ dữ liệu Phase 2.
+
+| Chỉ tiêu | Ghép thử ban đầu | Kết quả cuối |
+|---|---:|---:|
+| Global Track | 17 | 17 |
+| Shape rời | 0 | 0 |
+| Cảnh báo GID tại frame gối | 0 | 0 |
+| Cảnh báo class tại frame gối | 0 | 0 |
+| Cảnh báo hướng xoay tại frame gối | 0 | 0 |
+| Cảnh báo LWH tại F3 | 0 | 0 |
+| Cảnh báo LWH tại F7 | 10 | 9 |
+| Cảnh báo LWH tại F11 | 2 | 2 |
+| Cảnh báo LWH tại F16 | 5 | 5 |
+| Tổng cảnh báo LWH | 17 | 16 |
+
+Cả 5 thành viên thống nhất giữ nguyên kết quả hiện tại. Toàn bộ 16 cảnh báo kích thước được ghi nhận theo đồng thuận tại QUYET_DINH.md và KIEM_CHEO.md.
+
+Với vai trò Leader, tôi tổng hợp kết quả kiểm chéo, chốt dữ liệu nhóm và thực hiện kiểm tra điều kiện nộp bài.
+
+Ngày chốt: 14/12/2026.
